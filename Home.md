@@ -1,6 +1,6 @@
 # Welcome to the ValueService wiki!
 
-To convert a value to its decimal equivalent by simply entering it in the "Input with postfactor" and clicking on convert:
+Convert a value to its decimal equivalent by simply entering it in the "Input with postfactor" and clicking on convert:
 
 ![image](https://user-images.githubusercontent.com/113838545/193751158-3be3cc5c-adfe-4d5f-b980-f3a289241d28.png)
 
